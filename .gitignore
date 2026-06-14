@@ -1,0 +1,19 @@
+*.egg-info/
+
+.env
+.venv/
+*.log
+logs/
+
+# Python compiled files
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
+
+# IDEs and Editors
+.vscode/
+.idea/
+
+data/
